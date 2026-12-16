@@ -121,7 +121,7 @@
 
                 if (achievementPercentage >= 150 && returnRate <= 5)
                 {
-                    bonus = 2000m;
+                    bonus = 3000m;
                 }
 
 
