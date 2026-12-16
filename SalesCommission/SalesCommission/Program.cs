@@ -74,6 +74,25 @@
                     commissionRate = 0.08m;
                 }
 
+                string performanceStatus;
+
+                if (achievementPercentage >= 150)
+                {
+                    performanceStatus = "Outstanding";
+                }
+                else if (achievementPercentage >= 100)
+                {
+                    performanceStatus = "Target Achieved";
+                }
+                else if (achievementPercentage >= 50)
+                {
+                    performanceStatus = "Below Target";
+                }
+                else
+                {
+                    performanceStatus = "Needs Improvement";
+                }
+
                 decimal originalCommission = netSales * commissionRate;
                 decimal returnRate;
 
@@ -125,6 +144,7 @@
                 Console.WriteLine($"Commission Deduction: {commissionDeduction:N2} EGP");
                 Console.WriteLine($"Final Commission: {finalCommission:N2} EGP");
                 Console.WriteLine($"Performance Bonus: {bonus:N2} EGP");
+                Console.WriteLine($"Performance Status: {performanceStatus}");
             }
             else
             {
