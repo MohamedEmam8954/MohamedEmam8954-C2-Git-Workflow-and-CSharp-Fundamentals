@@ -74,10 +74,24 @@
                 }
 
                 decimal originalCommission = netSales * commissionRate;
+                decimal returnRate = (returnedProducts / grossSales) * 100;
+
+                decimal commissionDeduction;
+
+                if (returnRate > 10)
+                {
+                    commissionDeduction = originalCommission * 0.50m;
+                }
+                else
+                {
+                    commissionDeduction = 0m;
+                }
+
+                decimal finalCommission = originalCommission - commissionDeduction;
 
 
-              
-             
+
+
 
                 // ========== REPORT ==========
 
