@@ -111,7 +111,11 @@
 
                 // ========== REPORT ==========
 
+<<<<<<< HEAD
                 Console.WriteLine("========== MONTHLY COMPENSATION REPORT ==========");
+=======
+                Console.WriteLine("========== SALES COMMISSION REPORT ==========");
+>>>>>>> feature/header-sales
                 Console.WriteLine($"Employee Name: {employeeName}");
                 Console.WriteLine($"Basic Salary: {basicSalary:N2} EGP");
                 Console.WriteLine($"Gross Sales: {grossSales:N2} EGP");
