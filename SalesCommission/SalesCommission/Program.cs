@@ -98,6 +98,12 @@
                 }
 
                 decimal finalCommission = originalCommission - commissionDeduction;
+                decimal bonus = 0m;
+
+                if (achievementPercentage >= 150 && returnRate <= 5)
+                {
+                    bonus = 2000m;
+                }
 
 
 
@@ -118,6 +124,7 @@
                 Console.WriteLine($"Original Commission: {originalCommission:N2} EGP");
                 Console.WriteLine($"Commission Deduction: {commissionDeduction:N2} EGP");
                 Console.WriteLine($"Final Commission: {finalCommission:N2} EGP");
+                Console.WriteLine($"Performance Bonus: {bonus:N2} EGP");
             }
             else
             {
