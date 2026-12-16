@@ -26,6 +26,7 @@
             if (isValid)
             {
                 decimal netSales = grossSales - returnedProducts;
+                decimal achievementPercentage = (netSales / monthlyTarget) * 100;
 
 
                 // ========== REPORT ==========
