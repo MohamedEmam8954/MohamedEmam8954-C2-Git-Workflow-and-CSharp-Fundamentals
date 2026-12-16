@@ -1,10 +1,10 @@
-﻿namespace SalesCommission
+﻿
+namespace SalesCommission
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-
             // ========== EMPLOYEE DATA ==========
 
             string employeeName = "Mona Adel";
@@ -48,13 +48,14 @@
             }
 
 
-
             // ========== CALCULATIONS ==========
 
             if (isValid)
             {
                 decimal netSales = grossSales - returnedProducts;
+
                 decimal achievementPercentage = (netSales / monthlyTarget) * 100;
+
                 decimal commissionRate;
 
                 if (achievementPercentage < 50)
@@ -94,6 +95,7 @@
                 }
 
                 decimal originalCommission = netSales * commissionRate;
+
                 decimal returnRate;
 
                 if (grossSales == 0)
@@ -117,6 +119,7 @@
                 }
 
                 decimal finalCommission = originalCommission - commissionDeduction;
+
                 decimal bonus = 0m;
 
                 if (achievementPercentage >= 150 && returnRate <= 5)
@@ -124,33 +127,46 @@
                     bonus = 2000m;
                 }
 
+                // Final Compensation
 
-
+                decimal finalCompensation = basicSalary + finalCommission + bonus;
 
 
                 // ========== REPORT ==========
 
                 Console.WriteLine("========== MONTHLY SALES COMPENSATION REPORT ==========");
+
                 Console.WriteLine($"Employee Name: {employeeName}");
                 Console.WriteLine($"Basic Salary: {basicSalary:N2} EGP");
+
+                Console.WriteLine("--------------------------------------------------");
+
                 Console.WriteLine($"Gross Sales: {grossSales:N2} EGP");
                 Console.WriteLine($"Returned Products: {returnedProducts:N2} EGP");
                 Console.WriteLine($"Net Sales: {netSales:N2} EGP");
                 Console.WriteLine($"Monthly Target: {monthlyTarget:N2} EGP");
                 Console.WriteLine($"Achievement: {achievementPercentage:N2}%");
                 Console.WriteLine($"Return Rate: {returnRate:N2}%");
+
+                Console.WriteLine("--------------------------------------------------");
+
                 Console.WriteLine($"Commission Rate: {commissionRate:P0}");
                 Console.WriteLine($"Original Commission: {originalCommission:N2} EGP");
                 Console.WriteLine($"Commission Deduction: {commissionDeduction:N2} EGP");
                 Console.WriteLine($"Final Commission: {finalCommission:N2} EGP");
                 Console.WriteLine($"Performance Bonus: {bonus:N2} EGP");
+
+                Console.WriteLine("--------------------------------------------------");
+
+                Console.WriteLine($"Final Compensation: {finalCompensation:N2} EGP");
                 Console.WriteLine($"Performance Status: {performanceStatus}");
+
+                Console.WriteLine("==================================================");
             }
             else
             {
                 Console.WriteLine(errorMessage);
             }
-
         }
     }
 }
