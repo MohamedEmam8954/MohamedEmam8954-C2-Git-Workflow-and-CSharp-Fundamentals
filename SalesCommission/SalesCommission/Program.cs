@@ -11,8 +11,8 @@
 
             decimal basicSalary = 8000m;
 
-            decimal grossSales = 210000m;
-            decimal returnedProducts = 6000m;
+            decimal grossSales = 0m;
+            decimal returnedProducts = 0m;
             decimal monthlyTarget = 120000m;
 
 
@@ -75,7 +75,16 @@
                 }
 
                 decimal originalCommission = netSales * commissionRate;
-                decimal returnRate = (returnedProducts / grossSales) * 100;
+                decimal returnRate;
+
+                if (grossSales == 0)
+                {
+                    returnRate = 0m;
+                }
+                else
+                {
+                    returnRate = (returnedProducts / grossSales) * 100;
+                }
 
                 decimal commissionDeduction;
 
