@@ -10,6 +10,7 @@
             string employeeName = "Mona Adel";
 
             decimal basicSalary = 8000m;
+
             decimal grossSales = 210000m;
             decimal returnedProducts = 6000m;
             decimal monthlyTarget = 120000m;
@@ -95,8 +96,19 @@
 
                 // ========== REPORT ==========
 
+                Console.WriteLine("========== SALES REPORT ==========");
                 Console.WriteLine($"Employee Name: {employeeName}");
+                Console.WriteLine($"Basic Salary: {basicSalary:N2} EGP");
+                Console.WriteLine($"Gross Sales: {grossSales:N2} EGP");
+                Console.WriteLine($"Returned Products: {returnedProducts:N2} EGP");
                 Console.WriteLine($"Net Sales: {netSales:N2} EGP");
+                Console.WriteLine($"Monthly Target: {monthlyTarget:N2} EGP");
+                Console.WriteLine($"Achievement: {achievementPercentage:N2}%");
+                Console.WriteLine($"Return Rate: {returnRate:N2}%");
+                Console.WriteLine($"Commission Rate: {commissionRate:P0}");
+                Console.WriteLine($"Original Commission: {originalCommission:N2} EGP");
+                Console.WriteLine($"Commission Deduction: {commissionDeduction:N2} EGP");
+                Console.WriteLine($"Final Commission: {finalCommission:N2} EGP");
             }
             else
             {
